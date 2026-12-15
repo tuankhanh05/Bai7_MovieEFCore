@@ -1,0 +1,25 @@
+﻿
+<h2>Đăng nhập</h2>
+
+<div asp-validation-summary="All" class="text-danger"></div>
+
+<form asp-controller="Account" asp-action="Login" method="post">
+    <div>
+        <label>Email</label>
+        <input type="email" name="email" required />
+    </div>
+
+    <div>
+        <label>Mật khẩu</label>
+        <input type="password" name="password" required />
+    </div>
+
+    <div>
+        <input type="checkbox" name="rememberMe" value="true" />
+        <label>Ghi nhớ đăng nhập</label>
+    </div>
+
+    <button type="submit">Đăng nhập</button>
+</form>
+
+<a href="/Account/Register">Đăng ký tài khoản</a>
